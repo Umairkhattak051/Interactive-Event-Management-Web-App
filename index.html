@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EventSphere</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="topbar">
+    <div class="logo">EventSphere</div>
+    <div class="tagline">Plan smarter • Celebrate better</div>
+</nav>
+
+<section class="hero">
+    <h1>Your Events, Organized</h1>
+    <p>Search, track and create events in one place</p>
+    <input type="text" id="searchInput" placeholder="Type to search events...">
+</section>
+
+<section class="events-wrapper" id="eventList">
+    <!-- Events will be injected here -->
+</section>
+
+<section class="create-event">
+    <h2>Create Event</h2>
+    <form id="eventForm">
+        <div class="field">
+            <label>Event Title</label>
+            <input type="text" id="eventName">
+        </div>
+
+        <div class="field">
+            <label>Event Date</label>
+            <input type="date" id="eventDate">
+        </div>
+
+        <div class="field">
+            <label>Details</label>
+            <textarea id="eventDescription"></textarea>
+        </div>
+
+        <button type="submit">Save Event</button>
+        <p id="warning"></p>
+    </form>
+</section>
+
+<footer class="page-footer">
+    <p>© 2026 Muhammad Umair. All rights reserved.</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
